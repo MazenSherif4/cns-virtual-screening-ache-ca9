@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+env/
+
+# Docking / MD outputs — regenerate, do not version
+*.dcd
+*.nc
+*.rst7
+*.prmtop
+*.inpcrd
+*.log
+out/
+output/
+scratch/
+
+# Large vendor libraries — download separately, see README
+Enamine_*.sdf
+*_plated_*.sdf
+
+# OS
+.DS_Store
+Thumbs.db

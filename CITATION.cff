@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Docking_04"
+authors:
+  - family-names: "Sherif"
+    given-names: "Mazen"
+    affiliation: "Egypt-Japan University of Science and Technology (E-JUST)"
+repository-code: "https://github.com/MazenSherif4/Docking_04"
+license: MIT
+year: 2026
